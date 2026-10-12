@@ -19,3 +19,6 @@ dev-*.txt
 .playwright-cli/
 output/
 screenshots/
+
+# Deployment credentials and local recovery notes
+.local-deploy/
